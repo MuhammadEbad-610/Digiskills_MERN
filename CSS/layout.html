@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Layout</title>
+  <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+
+  <h1>CSS Layout Practice</h1>
+
+  <!-- 1. DISPLAY -->
+  <section class="section">
+    <h2>1. Display</h2>
+    <div class="block-demo">div (block): takes full width</div>
+    <span class="inline-demo">span (inline)</span>
+    <span class="inline-demo">span (inline)</span>
+    <div class="inline-block-demo">inline-block</div>
+    <div class="inline-block-demo">inline-block</div>
+    <div class="hidden-demo">I am display: none (invisible)</div>
+  </section>
+
+  <!-- 2. POSITION -->
+  <section class="section">
+    <h2>2. Position</h2>
+    <div class="static-box">static (default)</div>
+    <div class="relative-box">relative (shifted from its normal spot)</div>
+    <div class="parent">
+      parent (position: relative)
+      <div class="absolute-box">absolute</div>
+    </div>
+    <div class="fixed-box">fixed</div>
+    <div class="sticky-box">sticky (scroll to see)</div>
+  </section>
+
+  <!-- 3. FLEXBOX -->
+  <section class="section">
+    <h2>3. Flexbox</h2>
+
+    <h3>justify-content: space-between</h3>
+    <div class="flex-container jc-between">
+      <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+    </div>
+
+    <h3>justify-content: center</h3>
+    <div class="flex-container jc-center">
+      <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+    </div>
+
+    <h3>align-items: center</h3>
+    <div class="flex-container ai-center">
+      <div class="item tall">1</div><div class="item">2</div><div class="item">3</div>
+    </div>
+
+    <h3>flex-direction: column</h3>
+    <div class="flex-container dir-column">
+      <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+    </div>
+
+    <h3>flex-wrap + gap</h3>
+    <div class="flex-container wrap">
+      <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+      <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+    </div>
+
+    <h3>flex-grow</h3>
+    <div class="flex-container">
+      <div class="item">fixed</div>
+      <div class="item grow">grow: 1</div>
+      <div class="item">fixed</div>
+    </div>
+  </section>
+
+  <!-- 4. REAL EXAMPLE: NAVBAR -->
+  <section class="section">
+    <h2>4. Navbar (real use)</h2>
+    <nav class="navbar">
+      <div class="logo">MyLogo</div>
+      <ul class="nav-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- 5. PERFECT CENTERING -->
+  <section class="section">
+    <h2>5. Perfect Centering</h2>
+    <div class="center-box">
+      <div class="item">Centered</div>
+    </div>
+  </section>
+
+</body>
+</html>
