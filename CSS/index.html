@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Basics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="page-title">CSS Basics Practice</h1>
+
+  <div class="section">
+    <h2>1. Selectors</h2>
+    <p>Element selector paragraph.</p>
+    <p class="note">A note with a <span>bold span</span>.</p>
+    <ul class="menu">
+      <li>Direct child item
+        <ul><li>Nested item</li></ul>
+      </li>
+    </ul>
+    <input type="text" placeholder="Attribute selector">
+    <button class="btn">Hover me</button>
+  </div>
+
+  <div class="section">
+    <h2>2. Box Model</h2>
+    <div class="box">Content + padding + border + margin</div>
+  </div>
+
+  <div class="section">
+    <h2>3. Specificity</h2>
+    <p class="demo">Blue: element + class</p>
+    <p class="demo" id="special">Orange: id wins</p>
+    <p class="demo force" id="special">Red: !important wins</p>
+    <p class="demo" style="color: purple;">Purple: inline style</p>
+  </div>
+
+  <div class="section">
+    <h2>4. Units</h2>
+    <div class="units-parent">
+      <div class="u-px">200px</div>
+      <div class="u-pct">50%</div>
+      <div class="u-rem">20rem</div>
+      <div class="u-vh">20vh</div>
+    </div>
+  </div>
+</body>
+</html>
