@@ -1,0 +1,134 @@
+/* =====================================================
+   1. DECLARING VARIABLES
+   - Names start with two dashes: --name
+   - Declare on :root so they are available everywhere
+   - Read with var(--name)
+   ===================================================== */
+:root {
+  --primary: #1a4d8f;
+  --danger: #c62828;
+  --success: #2e7d32;
+
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --text: #222222;
+
+  --radius: 8px;
+  --spacing: 1rem;
+  --font-main: Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: var(--spacing);
+  transition: background 0.3s, color 0.3s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing);
+}
+
+.section {
+  background: var(--surface);
+  padding: var(--spacing);
+  margin-bottom: var(--spacing);
+  border-radius: var(--radius);
+}
+
+/* =====================================================
+   2. REUSABILITY
+   Change --primary once and everything updates.
+   ===================================================== */
+.btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Override the variable locally instead of rewriting the whole rule */
+.btn-danger  { --primary: var(--danger); }
+.btn-success { --primary: var(--success); }
+
+.card {
+  background: var(--bg);
+  padding: var(--spacing);
+  border-radius: var(--radius);
+  border-left: 5px solid var(--primary);
+  margin-top: 10px;
+}
+
+/* =====================================================
+   3. SCOPE
+   A variable declared on a selector is available only
+   to that element and its descendants.
+   ===================================================== */
+.special-card {
+  --primary: #e65100;          /* local override: only this card is affected */
+  --radius: 0;
+}
+
+/* =====================================================
+   4. INHERITANCE
+   Custom properties are inherited by children.
+   ===================================================== */
+.parent {
+  --text-color: crimson;
+  padding: var(--spacing);
+  border: 2px solid var(--text-color);
+}
+.child {
+  color: var(--text-color);     /* inherited from .parent */
+  margin-top: 10px;
+}
+
+/* =====================================================
+   5. FALLBACK VALUES
+   var(--name, fallback)
+   ===================================================== */
+.fallback-box {
+  background: var(--missing, #ffe9a8);   /* --missing is not defined, so the fallback is used */
+  padding: var(--spacing);
+}
+
+/* =====================================================
+   6. THEMING
+   Redefine the same variables under a different selector.
+   ===================================================== */
+[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --text: #f1f1f1;
+  --primary: #4d94ff;
+}
+
+/* Auto dark mode from the user's system setting */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --text: #f1f1f1;
+    --primary: #4d94ff;
+  }
+}
+
+/* =====================================================
+   7. VARIABLES WITH calc()
+   ===================================================== */
+:root {
+  --base-size: 8px;
+}
+.calc-example {
+  padding: calc(var(--base-size) * 2);   /* 16px */
+  margin: calc(var(--base-size) * 4);    /* 32px */
+}

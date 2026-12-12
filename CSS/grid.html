@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid</title>
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+
+  <h1>CSS Grid Practice</h1>
+
+  <!-- 1. Basic columns -->
+  <h2>1. Basic Grid (3 columns)</h2>
+  <div class="grid basic">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+    <div class="item">4</div>
+    <div class="item">5</div>
+    <div class="item">6</div>
+  </div>
+
+  <!-- 2. Rows and columns with different sizes -->
+  <h2>2. Rows and Columns Sizing</h2>
+  <div class="grid sized">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+    <div class="item">4</div>
+    <div class="item">5</div>
+    <div class="item">6</div>
+  </div>
+
+  <!-- 3. Spanning -->
+  <h2>3. Spanning Rows and Columns</h2>
+  <div class="grid spanning">
+    <div class="item span-2">span 2 columns</div>
+    <div class="item">2</div>
+    <div class="item tall">span 2 rows</div>
+    <div class="item">4</div>
+    <div class="item">5</div>
+    <div class="item">6</div>
+  </div>
+
+  <!-- 4. Alignment -->
+  <h2>4. Alignment</h2>
+  <div class="grid align">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <!-- 5. Responsive auto-fit grid -->
+  <h2>5. Responsive Grid (no media query)</h2>
+  <div class="grid responsive">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+    <div class="item">4</div>
+    <div class="item">5</div>
+    <div class="item">6</div>
+  </div>
+
+  <!-- 6. Full page layout with grid areas -->
+  <h2>6. Page Layout with Grid Areas</h2>
+  <div class="page">
+    <header class="p-header">Header</header>
+    <nav class="p-nav">Nav</nav>
+    <main class="p-main">Main</main>
+    <aside class="p-aside">Aside</aside>
+    <footer class="p-footer">Footer</footer>
+  </div>
+
+</body>
+</html>
