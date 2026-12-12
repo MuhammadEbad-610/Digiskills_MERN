@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breakpoints</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-6 bg-gray-100">
+
+  <!-- 1. Color changes at each breakpoint -->
+  <div class="bg-red-500 sm:bg-orange-500 md:bg-yellow-500 lg:bg-green-500 xl:bg-blue-500 text-white p-6 mb-6">
+    Resize the window: the color changes at sm, md, lg, and xl.
+  </div>
+
+  <!-- 2. Text size grows with screen size -->
+  <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold mb-6">
+    Responsive Heading
+  </h1>
+
+  <!-- 3. Layout: column on mobile, row from md -->
+  <div class="flex flex-col md:flex-row gap-4 mb-6">
+    <div class="bg-white p-6 flex-1">Box 1</div>
+    <div class="bg-white p-6 flex-1">Box 2</div>
+    <div class="bg-white p-6 flex-1">Box 3</div>
+  </div>
+
+  <!-- 4. Grid: 1, 2, then 4 columns -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    <div class="bg-purple-500 text-white p-6">Card 1</div>
+    <div class="bg-purple-500 text-white p-6">Card 2</div>
+    <div class="bg-purple-500 text-white p-6">Card 3</div>
+    <div class="bg-purple-500 text-white p-6">Card 4</div>
+  </div>
+
+  <!-- 5. Show and hide by screen size -->
+  <p class="block md:hidden bg-blue-200 p-3 mb-2">Visible on mobile only</p>
+  <p class="hidden md:block bg-green-200 p-3">Visible on md and larger only</p>
+
+</body>
+</html>
