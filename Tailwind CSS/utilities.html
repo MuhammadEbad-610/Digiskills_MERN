@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Utilities</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 p-6 font-sans">
+
+  <h1 class="text-4xl font-bold text-center text-blue-700 mb-8">Tailwind Utilities</h1>
+
+  <!-- 1. COLORS -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">1. Colors</h2>
+
+    <!-- Background colors with shades 100 to 900 -->
+    <div class="flex gap-2 mb-4">
+      <div class="w-16 h-16 bg-blue-100"></div>
+      <div class="w-16 h-16 bg-blue-300"></div>
+      <div class="w-16 h-16 bg-blue-500"></div>
+      <div class="w-16 h-16 bg-blue-700"></div>
+      <div class="w-16 h-16 bg-blue-900"></div>
+    </div>
+
+    <!-- Text, border, opacity, arbitrary -->
+    <p class="text-red-600">text-red-600</p>
+    <p class="text-green-600">text-green-600</p>
+    <div class="border-4 border-purple-500 p-3 my-3">border-purple-500</div>
+    <div class="bg-blue-500/50 p-3 text-white">bg-blue-500 at 50% opacity</div>
+    <div class="bg-[#e65100] p-3 text-white mt-3">Arbitrary color: bg-[#e65100]</div>
+  </section>
+
+  <!-- 2. SPACING: PADDING -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">2. Padding</h2>
+    <div class="flex flex-wrap gap-4">
+      <div class="bg-blue-200"><div class="bg-blue-500 text-white p-2">p-2</div></div>
+      <div class="bg-blue-200"><div class="bg-blue-500 text-white p-6">p-6</div></div>
+      <div class="bg-blue-200"><div class="bg-blue-500 text-white px-8 py-2">px-8 py-2</div></div>
+      <div class="bg-blue-200"><div class="bg-blue-500 text-white pt-8 pl-2">pt-8 pl-2</div></div>
+    </div>
+  </section>
+
+  <!-- 3. SPACING: MARGIN -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">3. Margin</h2>
+    <div class="bg-gray-200 p-2">
+      <div class="bg-green-500 text-white p-3 mb-6">mb-6 (space below)</div>
+      <div class="bg-green-500 text-white p-3 ml-10">ml-10 (space on left)</div>
+      <div class="bg-green-500 text-white p-3 mt-4 w-48 mx-auto">mx-auto (centered)</div>
+    </div>
+
+    <!-- space-y and gap: spacing between children -->
+    <div class="mt-6 space-y-2">
+      <div class="bg-orange-400 p-2">space-y-2 child 1</div>
+      <div class="bg-orange-400 p-2">space-y-2 child 2</div>
+      <div class="bg-orange-400 p-2">space-y-2 child 3</div>
+    </div>
+  </section>
+
+  <!-- 4. WIDTH AND HEIGHT -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">4. Width and Height</h2>
+
+    <div class="w-32 h-16 bg-pink-500 text-white mb-2">w-32 h-16</div>
+    <div class="w-1/2 bg-pink-500 text-white p-2 mb-2">w-1/2</div>
+    <div class="w-3/4 bg-pink-500 text-white p-2 mb-2">w-3/4</div>
+    <div class="w-full bg-pink-500 text-white p-2 mb-2">w-full</div>
+    <div class="w-[300px] bg-pink-500 text-white p-2 mb-2">w-[300px] arbitrary</div>
+    <div class="max-w-md bg-pink-500 text-white p-2 mb-2">max-w-md (never wider than 28rem)</div>
+    <div class="size-20 bg-pink-500 text-white mb-2">size-20</div>
+    <div class="h-24 min-h-[6rem] bg-pink-300 p-2">h-24</div>
+
+    <div class="h-40 bg-gray-300 mt-4 flex items-center justify-center">
+      <div class="h-1/2 w-1/2 bg-pink-600 text-white flex items-center justify-center">
+        h-1/2 w-1/2 of the parent
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TYPOGRAPHY -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">5. Typography</h2>
+
+    <p class="text-xs">text-xs</p>
+    <p class="text-sm">text-sm</p>
+    <p class="text-base">text-base (16px)</p>
+    <p class="text-xl">text-xl</p>
+    <p class="text-3xl">text-3xl</p>
+
+    <p class="font-light">font-light</p>
+    <p class="font-normal">font-normal</p>
+    <p class="font-bold">font-bold</p>
+    <p class="italic">italic</p>
+    <p class="underline decoration-blue-500">underline</p>
+    <p class="uppercase tracking-widest">uppercase tracking-widest</p>
+    <p class="font-mono">font-mono</p>
+
+    <p class="text-left">text-left</p>
+    <p class="text-center">text-center</p>
+    <p class="text-right">text-right</p>
+
+    <p class="max-w-md leading-relaxed mt-4">
+      leading-relaxed sets the line height. Longer paragraphs become much easier to read
+      when the line spacing and line length are controlled.
+    </p>
+    <p class="max-w-xs truncate mt-4">truncate cuts off very long text with an ellipsis at the end of the line.</p>
+  </section>
+
+  <!-- 6. PUTTING IT TOGETHER: PROFILE CARD -->
+  <section class="bg-white p-6 rounded-xl mb-8">
+    <h2 class="text-2xl font-semibold mb-4">6. Card Example</h2>
+    <div class="max-w-sm mx-auto bg-white border border-gray-200 rounded-2xl shadow-lg p-6">
+      <div class="w-16 h-16 rounded-full bg-blue-600 text-white text-2xl font-bold flex items-center justify-center mb-4">E</div>
+      <h3 class="text-xl font-bold text-gray-900 mb-1">Muhammad Ebad</h3>
+      <p class="text-sm text-gray-500 mb-4">MERN Stack Student</p>
+      <p class="text-gray-700 leading-relaxed mb-6">Learning to build full-stack apps one topic at a time.</p>
+      <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition">
+        Follow
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>
