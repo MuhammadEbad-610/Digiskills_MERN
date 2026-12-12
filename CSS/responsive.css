@@ -1,0 +1,144 @@
+/* =====================================================
+   MOBILE-FIRST: base styles are for small screens.
+   Then we ADD changes for larger screens with min-width.
+   ===================================================== */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+/* ---------- Navbar (mobile: stacked) ---------- */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: #1a4d8f;
+  color: white;
+  padding: 15px;
+}
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 40px 15px;
+  text-align: center;
+  background: #dbe9ff;
+}
+.hero h1 { font-size: 1.6rem; margin: 0 0 10px; }
+
+/* ---------- Cards (mobile: 1 column) ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* ---------- Content + sidebar (mobile: stacked) ---------- */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+}
+.sidebar { background: #ffe9a8; padding: 20px; }
+.main    { background: #d1ffd6; padding: 20px; }
+
+/* ---------- Responsive image ---------- */
+.photo {
+  width: 100%;       /* never wider than its container */
+  height: auto;      /* keeps the aspect ratio */
+  display: block;
+}
+
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =====================================================
+   TABLET: 768px and up
+   ===================================================== */
+@media (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .nav-links { flex-direction: row; gap: 20px; }
+
+  .hero h1 { font-size: 2.2rem; }
+
+  .cards { grid-template-columns: repeat(2, 1fr); }  /* 2 columns */
+
+  .content { flex-direction: row; }
+  .sidebar { width: 30%; }
+  .main    { width: 70%; }
+}
+
+/* =====================================================
+   DESKTOP: 1024px and up
+   ===================================================== */
+@media (min-width: 1024px) {
+  .hero h1 { font-size: 3rem; }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);           /* 4 columns */
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+/* =====================================================
+   OTHER USEFUL MEDIA QUERIES
+   ===================================================== */
+
+/* Max-width (desktop-first style) */
+@media (max-width: 600px) {
+  .footer { font-size: 0.85rem; }
+}
+
+/* Range: between two widths */
+@media (min-width: 600px) and (max-width: 900px) {
+  .hero { background: #ffd1d1; }
+}
+
+/* Orientation */
+@media (orientation: landscape) {
+  .hero { padding: 25px 15px; }
+}
+
+/* Dark mode preference */
+@media (prefers-color-scheme: dark) {
+  body { background: #121212; }
+}
+
+/* Print */
+@media print {
+  .navbar, .footer { display: none; }
+}
