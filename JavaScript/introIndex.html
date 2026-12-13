@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Intro</title>
+</head>
+<body>
+
+  <h1 id="title">Hello</h1>
+  <button id="btn">Click Me</button>
+
+  <!-- Internal script: placed at the END of body -->
+  <script>
+    console.log("Hello from the browser!");
+
+    const title = document.getElementById("title");
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", function () {
+      title.textContent = "You clicked the button!";
+    });
+  </script>
+
+</body>
+</html>
